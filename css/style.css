@@ -12,7 +12,12 @@
     --color-boton: #B026FF;
     --color-blanco: #FFFFFF;
     --color-negro: #000000;
-
+    --color-gris-oscuro: #262626;
+    --grafica-azul: #2F80ED;
+    --grafica-verde: #27AE60;
+    --grafica-amarillo: #F2C94C;
+    --grafica-rojo: #EB5757;
+    --color-cian: #00E5FF;
     /* Tipografía */
     --fuente: 'Inter', sans-serif;
     --fs-h1: 34px;

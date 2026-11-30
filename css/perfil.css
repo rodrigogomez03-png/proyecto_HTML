@@ -1,69 +1,212 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+button {
+    font-family: var(--fuente);
+    border: none;
+    cursor: pointer;
 }
 
-body {
-    background-color: var(--color-fondo);
+
+/* BANNER Y CABECERA  */
+.banner img {
+    /*caja*/
+    display: block;
+    width: 100%;
+    height: 215px;
+    /*mira el siguiente punto, llena toda la caja, mantiene la proporción y recorta lo que sobra*/
+    object-fit: cover;
+}
+
+/* FLEXBOX: avatar, datos y "Editar perfil" en fila */
+.perfil-cabecera {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 0 40px 24px;
+}
+
+/* El margen negativo sube el avatar para que se monte sobre el banner */
+.avatar {
+    /*para que aparezca arriba*/
+    position: relative;
+    width: 84px;
+    height: 84px;
+    margin-top: -30px;
+    border: 3px solid var(--color-trazo);
+    border-radius: 50%;
+    background-color: var(--color-tarjeta);
+    object-fit: cover;
+}
+
+.perfil-cabecera h1 {
+    font-size: var(--fs-h5);
+    font-weight: var(--peso-bold);
     color: var(--color-texto);
-    font-family: var(--fuente);
+}
+
+.perfil-datos {
+    display: flex;
+    gap: 16px;
+    font-size: var(--fs-body2);
+}
+
+.editar-perfil {
+    margin-left: auto;
+    font-size: var(--fs-body2);
+    color: var(--color-blanco);
+}
+
+/* GRID PRINCIPAL: columna grande y  columna lateral */
+.perfil-contenido {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+/* FLEXBOX: cada columna apila sus tarjetas */
+.col-principal,
+.col-lateral {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.tarjeta {
+    padding: 20px;
+    border: 1px solid var(--color-trazo);
+    border-radius: 12px;
+    background-color: var(--color-tarjeta);
+    font-size: var(--fs-caption);
+}
+
+.tarjeta h2 {
+    margin-bottom: 16px;
+    font-size: var(--fs-h3);
+    font-weight: var(--peso-bold);
+    color: var(--color-texto);
+}
+
+.col-lateral h2 {
     font-size: var(--fs-body);
 }
 
-a {
-    text-decoration: none;
-    color: inherit;
+/*  RESUMEN DE ACTIVIDAD  */
+/* GRID: 2 juegos lado a lado */
+.resumen-actividad {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
 }
 
-.header {
+.resumen-actividad img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.resumen-actividad p {
+    margin-top: 8px;
+}
+
+/* ESTADÍSTICAS  */
+/* GRID: dona y leyenda y gráfica semanal */
+.estadisticas {
+    display: grid;
+    grid-template-columns: auto auto 1fr;
+    gap: 24px;
+    /*por defecto cada elemento se estira hasta ocupar toda la altura de su fila*/
+    align-items: start;
+}
+
+.dona {
+    width: 90px;
+    height: 90px;
+}
+
+.leyenda ul {
+    margin-top: 8px;
+    list-style: none;
+}
+
+.leyenda li {
+    margin-top: 6px;
+}
+
+/* ::before dibuja un cuadrito de color antes del texto de cada item */
+.leyenda li::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 8px;
+}
+
+.fps::before {
+    background-color: var(--grafica-azul);
+}
+
+.rpg::before {
+    background-color: var(--color-boton);
+}
+
+.atc::before {
+    background-color: var(--grafica-verde);
+}
+
+.comandos::before {
+    background-color: var(--grafica-amarillo);
+}
+
+.genero::before {
+    background-color: var(--grafica-rojo);
+}
+
+.semanal img {
+    width: 100%;
+    height: auto;
+    margin-top: 8px;
+    border-radius: 6px;
+}
+
+/* COLUMNA LATERAL */
+.logro {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    height: 64px;
-    padding: 0 24px;
-    background-color: var(--color-banner);
-    border-bottom: 1px solid var(--color-trazo);
+    gap: 12px;
+    margin-bottom: 16px;
 }
 
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
+.logro img {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
-.logo-texto {
+.ver-mas {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    font-size: var(--fs-body2);
+    text-transform: none;
+}
+
+.historial-lista {
     display: flex;
     flex-direction: column;
-    color: var(--color-blanco);
+    gap: 8px;
+    margin-bottom: 12px;
 }
 
-.logo-texto span {
-    font-size: var(--fs-caption);
-    color: var(--color-boton);
+.historial-item {
+    padding: 8px 10px;
+    border-radius: 6px;
+    background-color: var(--color-gris-oscuro);
 }
 
-.menu {
-    display: flex;
-    gap: 40px;
-}
-
-.menu a {
-    padding: 22px 0;
-    font-size: var(--fs-nav);
-    font-weight: var(--peso-semibold);
-    color: var(--color-blanco);
-    border-bottom: 2px solid transparent;
-}
-
-.menu a.activo,
-.acciones a.activo {
-    border-bottom-color: var(--color-boton);
-}
-
-.acciones {
-    display: flex;
-    gap: 24px;
-    font-size: 20px;
+.historial-item h3 {
+    font-size: var(--fs-body2);
+    font-weight: var(--peso-regular);
     color: var(--color-blanco);
 }
