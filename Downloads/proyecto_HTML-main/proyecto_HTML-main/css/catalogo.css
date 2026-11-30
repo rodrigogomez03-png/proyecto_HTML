@@ -1,0 +1,197 @@
+/* Colores de las etiquetas y los precios */
+.morado { color: var(--color-boton); }
+.cian   { color: var(--color-cian); }
+.rosa   { color: var(--color-rosa); }
+.verde  { color: var(--color-verde); }
+
+/* FLEXBOX: título a la izquierda, buscador a la derecha */
+.catalogo-encabezado {
+    display: flex;
+     /*sirve para repartir el espacio sobrante entre los elementos internos de forma horizontal*/
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.catalogo-encabezado h1 {
+    margin-bottom: 8px;
+    font-size: var(--fs-h1);
+    font-weight: var(--peso-bold);
+    color: var(--color-blanco);
+}
+
+.buscador {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 380px;
+    padding: 12px 16px;
+    border: 1px solid var(--color-trazo);
+    border-radius: 12px;
+    background-color: var(--color-tarjeta);
+    color: var(--color-blanco);
+}
+
+.buscador input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--color-blanco);
+    font-family: var(--fuente);
+    font-size: var(--fs-body2);
+}
+
+/* GRID: filtros (ancho fijo) resultados (el resto) */
+.catalogo-contenido {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+/* FILTROS */
+/* sticky: se queda fijo mientras la página baja */
+.filtros {
+    position: sticky;
+    top: 24px;
+    padding: 20px;
+    border: 1px solid var(--color-trazo);
+    border-radius: 12px;
+    background-color: var(--color-tarjeta);
+    font-size: var(--fs-body2);
+}
+
+.filtros-titulo {
+    font-size: var(--fs-caption);
+    font-weight: var(--peso-bold);
+    color: var(--color-verde);
+}
+
+.filtros h3 {
+    margin-top: 12px;
+    font-size: var(--fs-body);
+    font-weight: var(--peso-bold);
+    color: var(--color-blanco);
+}
+
+/* FLEXBOX: checkbox y texto en fila */
+.filtros label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.filtros input[type="checkbox"] {
+    accent-color: var(--color-boton);
+}
+
+.ordenar {
+    margin-top: 16px;
+}
+
+.filtros select {
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    border: 1px solid var(--color-trazo);
+    border-radius: 8px;
+    background-color: var(--color-banner);
+    color: var(--color-blanco);
+    font-family: var(--fuente);
+    font-size: var(--fs-body2);
+}
+
+/*  RESULTADOS */
+.resultados-encabezado {
+    display: flex;
+     /*sirve para repartir el espacio sobrante entre los elementos internos de forma horizontal*/
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    font-size: var(--fs-caption);
+}
+
+.resultados-encabezado h2 {
+    font-size: var(--fs-h2);
+    font-weight: var(--peso-bold);
+    color: var(--color-blanco);
+}
+
+.favoritos {
+    padding: 8px 20px;
+    font-size: var(--fs-caption);
+    text-transform: none;
+}
+
+/* GRID: la cuadrícula de juegos en 3 columnas */
+.juegos {
+    display: grid;
+    /*1fr 1fr 1fr*/
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* FLEXBOX: dentro de cada tarjeta, todo apilado en columna */
+.juego {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 8px 8px 12px;
+    border: 1px solid var(--color-trazo);
+    border-radius: 12px;
+    background-color: var(--color-tarjeta);
+    font-size: var(--fs-caption);
+}
+
+.juego:hover {
+    border-color: var(--color-boton);
+}
+
+.juego img {
+    width: 100%;
+    height: 150px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.juego h3 {
+   
+    padding: 0 4px;
+    font-size: var(--fs-body);
+    font-weight: var(--peso-bold);
+    color: var(--color-blanco);
+}
+
+.etiqueta {
+    align-self: flex-start;
+    margin-top: 4px;
+    padding: 2px 10px;
+    border: 1px solid var(--color-boton);
+    border-radius: 999px;
+    font-weight: var(--peso-semibold);
+}
+
+.precio {
+    align-self: flex-end;
+    margin-right: 4px;
+    font-size: var(--fs-body);
+    font-weight: var(--peso-bold);
+}
+@media screen and (max-width: 1024px) {
+
+    /* Encabezado */
+    .catalogo-encabezado {
+        gap: 20px;
+    }
+
+    .buscador {
+        width: 300px;
+    }
+
+    /* Contenido */
+    .catalogo-contenido {
+        grid-template-columns: 190px 1fr;
+        gap: 18px;
+    }

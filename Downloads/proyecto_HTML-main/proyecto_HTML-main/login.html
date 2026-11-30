@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Glitch Control</title>
+
+    <!-- Fuente -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Iconos -->
+    <link rel="stylesheet" href="fonts/fontawesome-free-6.1.2-web/css/all.min.css">
+
+    <!-- CSS generales -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+
+    <!-- CSS del login -->
+    <link rel="stylesheet" href="css/login.css">
+
+</head>
+
+<body>
+
+    <!-- MENÚ PRINCIPAL -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+
+            <img src="img/icono.png" alt="Glitch Control">
+
+            <div class="logo-texto">
+                <strong>Glitch</strong>
+                <span>Control</span>
+            </div>
+
+        </a>
+
+
+        <nav class="menu">
+
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="suscripcion.html">Suscripción</a>
+            <a href="comunidad.html">Comunidad</a>
+            <a href="crear-juego.html">Editor</a>
+            <a href="perfil.html">Perfil</a>
+            <a href="preguntas-frecuentes.html">Soporte</a>
+
+        </nav>
+
+
+        <div class="acciones">
+
+            <a href="comunidad.html">
+                <i class="fa-solid fa-bell"></i>
+            </a>
+
+            <a href="opcionesDepago.html">
+                <i class="fa-solid fa-basket-shopping"></i>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO LOGIN -->
+
+    <main class="login-contenedor">
+
+        <section class="login-formulario">
+
+            <!-- TITULO -->
+
+            <div class="login-titulo">
+                <h1>USER LOGIN</h1>
+            </div>
+
+
+            <!-- FORMULARIO -->
+
+            <form class="form-login">
+
+                <!-- EMAIL -->
+
+                <div class="campo-login">
+
+                    <i class="fa-regular fa-envelope"></i>
+
+                    <div class="campo-input">
+
+                        <label for="email">Email ID</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- PASSWORD -->
+
+                <div class="campo-login">
+
+                    <i class="fa-solid fa-ellipsis"></i>
+
+                    <div class="campo-input">
+
+                        <label for="password">Password</label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- OPCIONES -->
+
+                <div class="opciones-login">
+
+                    <label class="recordarme">
+
+                        <input
+                            type="checkbox"
+                            id="recordarme"
+                            name="recordarme"
+                        >
+
+                        <span>Recuérdame</span>
+
+                    </label>
+
+
+                    <a href="recuperar-password.html" class="recuperar-password">
+                        Forgot Password?
+                    </a>
+
+                </div>
+
+
+                <!-- BOTON -->
+
+                <button type="submit" class="btn-login">
+                    LOGIN
+                </button>
+                <a href="registro.html" class="btn-register">
+                    REGISTER
+                </a>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunidad | Glitch Control</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fonts/fontawesome-free-6.1.2-web/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/comunidad.css">
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="img/icono.png" alt="Glitch Control">
+            <div class="logo-texto">
+                <strong>Glitch</strong>
+                <span>Control</span>
+            </div>
+        </a>
+
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="suscripcion.html">Suscripción</a>
+            <a href="comunidad.html" class="activo">Comunidad</a>
+            <a href="crear-juego.html">Editor</a>
+            <a href="perfil.html">Perfil</a>
+            <a href="preguntas-frecuentes.html">Soporte</a>
+        </nav>
+
+        <div class="acciones">
+            <a href="comunidad.html"><i class="fa-solid fa-bell"></i></a>
+            <a href="opcionesDepago.html"><i class="fa-solid fa-basket-shopping"></i></a>
+        </div>
+    </header>
+     
+        <main class="comunidad">
+
+       
+
+        <!-- Foros -->
+        <div class="columna">
+            <section class="tarjeta foros">
+                <div class="titulo-icono">
+                    <h2>Foros</h2>
+                    <i class="fa-regular fa-message"></i>
+                </div>
+                <p class="subtitulo">12.4K conversaciones</p>
+
+                <div class="buscador">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Buscar en foro">
+                </div>
+
+                <div class="filtros">
+                    <button class="filtro activo">General</button>
+                    <button class="filtro">Bugs</button>
+                    <button class="filtro">LFG</button>
+                </div>
+
+                <div class="posts">
+                    <article class="post">
+                        <i class="fa-regular fa-file post-icono"></i>
+                        <div class="post-texto">
+                            <h3>Mejores ajustes para tu PC</h3>
+                            <p>Comparte tus configuraciones y FPS.</p>
+                            <p>132 · hace 12 min</p>
+                        </div>
+                        <i class="fa-regular fa-message post-comentar"></i>
+                    </article>
+
+                    <article class="post">
+                        <i class="fa-regular fa-file post-icono"></i>
+                        <div class="post-texto">
+                            <h3>¿Cómo mejorar en Java?</h3>
+                            <p>Consejos para proyectos y prácticas.</p>
+                            <p> 89 · hace 12 min</p>
+                        </div>
+                        <i class="fa-regular fa-message post-comentar"></i>
+                    </article>
+
+                    <article class="post">
+                        <i class="fa-regular fa-file post-icono"></i>
+                        <div class="post-texto">
+                            <h3>Jugadores para partidas</h3>
+                            <p>Encuentra gente para jugar en equipo.</p>
+                            <p> 64 · hace 12 min</p>
+                        </div>
+                        <i class="fa-regular fa-message post-comentar"></i>
+                    </article>
+                </div>
+
+                <button class="boton nuevo-post">+ Nuevo post</button>
+                <p class="mostrando">Mostrando 3 de 128 temas</p>
+            </section>
+        </div>
+
+        <!-- Grupos y Eventos -->
+        <div class="columna">
+            <section class="tarjeta grupos">
+                <div class="encabezado">
+                    <div>
+                        <h2>Grupos</h2>
+                        <p>Comunidades activas que podrían interesarte</p>
+                    </div>
+                    <a href="comunidad.html" class="ver-todos">Ver todos →</a>
+                </div>
+
+                <div class="grupos-lista">
+                    <article class="grupo">
+                        <i class="fa-solid fa-users grupo-icono"></i>
+                        <h3>Jugadores Competitivos</h3>
+                        <p>Competitivo · Latam · Español</p>
+                        <p>1,200 miembros</p>
+                        <button class="btn-unirse">Unirse</button>
+                    </article>
+
+                    <article class="grupo">
+                        <i class="fa-solid fa-users grupo-icono"></i>
+                        <h3>Java & Backend</h3>
+                        <p>Programación · Java · Proyectos</p>
+                        <p>684 miembros</p>
+                        <button class="btn-unirse">Unirse</button>
+                    </article>
+                </div>
+            </section>
+
+            <section class="tarjeta eventos">
+                <div class="encabezado">
+                    <h2>Eventos</h2>
+                    <div class="titulo-icono">
+                        <a href="comunidad.html" class="ver-todos">Ver todos →</a>
+                        <i class="fa-regular fa-calendar-plus icono-morado"></i>
+                    </div>
+                </div>
+
+                <div class="eventos-lista">
+                    <article class="evento">
+                        <img src="img/imgcomunidad1.png" alt="Evento Tournament">
+                        <div class="evento-info">
+                            <h3>TOURNAMENT</h3>
+                            <p>Upcoming Event</p>
+                            <div class="contador">
+                                <div class="tiempo"><p class="numero">09</p><p>DÍAS</p></div>
+                                <div class="tiempo"><p class="numero">20</p><p>HRS</p></div>
+                                <div class="tiempo"><p class="numero">36</p><p>MIN</p></div>
+                            </div>
+                            <button class="boton boton-borde">Register</button>
+                        </div>
+                    </article>
+
+                    <article class="evento">
+                        <img src="img/imgcomunidad2.png" alt="Evento Dev Stream">
+                        <div class="evento-info">
+                            <h3>DEV STREAM</h3>
+                            <p>Dev Stream</p>
+                            <div class="contador">
+                                <div class="tiempo"><p class="numero">09</p><p>DÍAS</p></div>
+                                <div class="tiempo"><p class="numero">29</p><p>HRS</p></div>
+                                <div class="tiempo"><p class="numero">46</p><p>MIN</p></div>
+                            </div>
+                            <button class="boton boton-borde">Register</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+
+        <!--Amigos y Comentarios -->
+        <div class="columna col-lateral">
+            <section class="tarjeta amigos">
+                <h2>Amigos</h2>
+                <p class="en-linea">5 en línea</p>
+
+                <div class="amigos-lista">
+
+                    <article class="amigo">
+                        <img src="img/imgcomunidad3.png" alt="Avatar de Victor">
+                        <div class="amigo-info">
+                            <h3>VICTOR</h3>
+                            <p class="estado">EN JUEGO</p>
+                        </div>
+                        <i class="fa-regular fa-message icono-blanco"></i>
+                    </article>
+
+                    <article class="amigo">
+                        <img src="img/imgcomunidad3.png" alt="Avatar de Victor">
+                        <div class="amigo-info">
+                            <h3>VICTOR</h3>
+                            <p class="estado">EN JUEGO</p>
+                        </div>
+                        <i class="fa-regular fa-message icono-blanco"></i>
+                    </article>
+
+                    <article class="amigo">
+                        <img src="img/imgcomunidad3.png" alt="Avatar de Victor">
+                        <div class="amigo-info">
+                            <h3>VICTOR</h3>
+                            <p class="estado">EN JUEGO</p>
+                        </div>
+                        <i class="fa-regular fa-message icono-blanco"></i>
+                    </article>
+                        
+                </div>
+            </section>
+
+            <section class="tarjeta comentarios">
+                <h2>Comentarios recientes</h2>
+
+                <article class="comentario">
+                    <div class="comentario-cabecera">
+                        <img src="img/imgcomunidad3.png" alt="Avatar de Victor">
+                        <div>
+                            <h3>VICTOR</h3>
+                            <p class="estado">EN JUEGO</p>
+                        </div>
+                    </div>
+                    <div class="comentario-pie">
+                        <p>Mucho lag con este juego</p>
+                        <div class="votos">
+                            <span><i class="fa-solid fa-arrow-up"></i> 12</span>
+                            <span><i class="fa-solid fa-arrow-down"></i> 1</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="comentario">
+                    <div class="comentario-cabecera">
+                        <img src="img/imgcomunidad3.png" alt="Avatar de Victor">
+                        <div>
+                            <h3>VICTOR</h3>
+                            <p class="estado">EN JUEGO</p>
+                        </div>
+                    </div>
+                    <div class="comentario-pie">
+                        <p>Mucho lag con este juego</p>
+                        <div class="votos">
+                            <span><i class="fa-solid fa-arrow-up"></i> 12</span>
+                            <span><i class="fa-solid fa-arrow-down"></i> 1</span>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </div>
+
+    </main>
+
+</body>
+</html>

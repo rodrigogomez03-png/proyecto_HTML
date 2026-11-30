@@ -1,0 +1,228 @@
+body {
+    background-color: var(--color-fondo);
+}
+/* BANNER PRINCIPAL */
+
+.bienvenida {
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background:
+        linear-gradient(rgba(7, 6, 13, 0.3), rgba(7, 6, 13, 0.3)),
+        url("/proyecto_html/img/backgroundInicio.jpeg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.contenido-bienvenida {
+    width: 80%;
+}
+
+.contenido-bienvenida h1 {
+    font-size: var(--fs-h1);
+    font-weight: var(--peso-bold);
+    color: var(--color-blanco);
+    border: 1px solid var(--color-boton);
+    padding: 8px;
+    margin-bottom: 8px;
+    background-color: var(--color-banner);
+}
+
+.contenido-bienvenida p {
+    font-size: var(--fs-body);
+    color: var(--color-texto);
+    margin-bottom: 35px;
+}
+
+.botones-bienvenida {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.btn-explorar,
+.btn-crear {
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: var(--fs-boton);
+    font-weight: var(--peso-semibold);
+}
+
+.btn-explorar {
+    background-color: var(--color-boton);
+    color: var(--color-blanco);
+}
+
+.btn-crear {
+    background-color: var(--color-verde);
+    color: var(--color-negro);
+}
+
+
+/* ESTADÍSTICAS */
+
+.estadisticas {
+    min-height: 70px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 20px;
+    background-color: var(--color-banner);
+}
+
+.estadistica {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.estadistica i {
+    font-size: var(--fs-h2);
+    color: var(--color-blanco);
+}
+
+.estadistica h3 {
+    font-size: var(--fs-body);
+    font-weight: var(--peso-semibold);
+    color: var(--color-blanco);
+}
+
+.estadistica span {
+    font-size: var(--fs-caption);
+    color: var(--color-texto);
+}
+
+
+/* JUEGOS DESTACADOS */
+
+.juegos-destacados {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 25px 12px;
+}
+
+.tarjeta-juego {
+    position: relative;
+    background-color: var(--color-tarjeta);
+    border: 1px solid var(--color-trazo);
+    box-shadow: 0 0 12px var(--color-fondo-trazo);
+    overflow: hidden;
+}
+
+.tarjeta-juego img {
+    display: block;
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    border-bottom: 3px solid var(--color-boton);
+}
+
+.etiqueta {
+    position: absolute;
+    top: 0;
+    left: 10px;
+    z-index: 1;
+    background-color: var(--color-boton);
+    color: var(--color-blanco);
+    font-size: var(--fs-caption);
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.tendencia {
+    background-color: var(--color-rosa);
+}
+
+.nuevo {
+    background-color: var(--color-verde);
+    color: var(--color-negro);
+}
+
+.informacion-juego {
+    padding: 10px;
+}
+
+.informacion-juego h3 {
+    font-size: var(--fs-body);
+    font-weight: var(--peso-semibold);
+    color: var(--color-blanco);
+    margin-bottom: 7px;
+}
+
+.informacion-juego p {
+    font-size: var(--fs-caption);
+    color: var(--color-texto);
+}
+
+
+/* PIE DE PÁGINA */
+
+.footer {
+    text-align: center;
+    padding: 12px;
+    font-size: var(--fs-caption);
+    color: var(--color-texto);
+    background-color: var(--color-banner);
+    border-top: 1px solid var(--color-trazo);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .juegos-destacados {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .estadisticas {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .header {
+        height: auto;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .menu {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .menu a {
+        padding: 5px 0;
+    }
+
+    .contenido-bienvenida h1 {
+        font-size: var(--fs-h3);
+    }
+
+    .botones-bienvenida {
+        gap: 12px;
+    }
+
+    .juegos-destacados {
+        grid-template-columns: 1fr;
+    }
+
+    .estadisticas {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

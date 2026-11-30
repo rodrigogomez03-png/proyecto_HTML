@@ -1,0 +1,221 @@
+
+/* FONDO */
+
+body {
+    background-color: var(--color-fondo);
+}
+
+
+/* CONTENEDOR PRINCIPAL */
+
+.registro-contenedor {
+    min-height: calc(100vh - 64px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 20px;
+}
+
+
+/* FORMULARIO */
+
+.registro-formulario {
+    position: relative;
+
+    width: 100%;
+    max-width: 500px;
+}
+
+
+/* BOTÓN LOGIN */
+
+.acceso-login {
+    display: flex;
+    justify-content: flex-end;
+
+    margin-bottom: 25px;
+}
+
+.acceso-login a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100px;
+    height: 30px;
+
+    border: 1px solid var(--color-boton);
+    border-radius: 6px;
+
+    color: var(--color-rosa);
+
+    font-family: var(--fuente);
+    font-size: var(--fs-caption);
+    font-weight: var(--peso-bold);
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.acceso-login a:hover {
+    background-color: var(--color-boton);
+    color: var(--color-blanco);
+}
+
+
+/* TITULO */
+
+.registro-titulo {
+    display: flex;
+    justify-content: center;
+
+    margin-bottom: 35px;
+}
+
+.registro-titulo h1 {
+    font-size: var(--fs-h2);
+    font-weight: var(--peso-bold);
+
+    color: var(--color-blanco);
+
+    padding: 6px 10px;
+
+    border: 1px solid var(--color-trazo);
+    border-radius: 12px;
+}
+
+
+/* FORMULARIO */
+
+.form-registro {
+    display: flex;
+    flex-direction: column;
+
+    gap: 22px;
+}
+
+
+/* CAMPOS */
+
+.campo-registro {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+}
+
+
+/* ICONOS */
+
+.campo-registro > i {
+    width: 25px;
+
+    text-align: center;
+
+    font-size: 22px;
+    color: var(--color-blanco);
+}
+
+
+/* CONTENEDOR INPUT */
+
+.campo-input-registro {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* LABELS */
+
+.campo-input-registro label {
+    font-size: 10px;
+    font-weight: var(--peso-semibold);
+
+    color: var(--color-blanco);
+
+    margin-bottom: 4px;
+}
+
+
+/* INPUTS */
+
+.campo-input-registro input {
+    width: 100%;
+    height: 22px;
+
+    background-color: transparent;
+
+    border: none;
+    border-bottom: 1px solid #777184;
+
+    outline: none;
+
+    color: var(--color-blanco);
+
+    font-family: var(--fuente);
+    font-size: var(--fs-body2);
+}
+
+.campo-input-registro input:focus {
+    border-bottom-color: var(--color-boton);
+}
+
+
+/* BOTÓN REGISTER */
+
+.btn-registro {
+    width: 45%;
+    height: 46px;
+
+    align-self: center;
+
+    margin-top: 15px;
+
+    background-color: transparent;
+
+    border: 1px solid var(--color-boton);
+    border-radius: 6px;
+
+    color: var(--color-rosa);
+
+    font-family: var(--fuente);
+    font-size: var(--fs-caption);
+    font-weight: var(--peso-bold);
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.btn-registro:hover {
+    background-color: var(--color-boton);
+    color: var(--color-blanco);
+
+    box-shadow: 0 0 12px rgba(176, 38, 255, 0.4);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .registro-contenedor {
+        padding: 25px;
+    }
+
+    .registro-formulario {
+        max-width: 100%;
+    }
+
+    .btn-registro {
+        width: 70%;
+    }
+
+}

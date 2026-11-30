@@ -1,0 +1,318 @@
+button {
+    font-family: var(--fuente);
+    border: none;
+    cursor: pointer;
+}
+
+
+
+/* GRID: 3 columnas principales (foros | grupos y eventos | amigos y comentarios) */
+.comunidad {
+    display: grid;
+    /*tres columnas. fr es una "fracción" del espacio disponiblecon la del medio es más ancha (1.3) y la última más angosta (0.8), en proporción 1 : 1.3 : 0.8.*/
+    grid-template-columns: 1fr 1.3fr 0.8fr;
+    gap: 24px;
+    align-items: start;
+}
+
+/* FLEXBOX: cada columna apila sus tarjetas */
+.columna {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Tarjeta base, la misma para todas las secciones */
+.tarjeta {
+    padding: 20px;
+    border: 1px solid var(--color-trazo);
+    border-radius: 12px;
+    background-color: var(--color-tarjeta);
+    font-size: var(--fs-caption);
+}
+
+.tarjeta h2 {
+    font-size: var(--fs-h3);
+    font-weight: var(--peso-bold);
+    color: var(--color-blanco);
+}
+
+.tarjeta h3 {
+    font-size: var(--fs-body);
+    font-weight: var(--peso-semibold);
+    color: var(--color-blanco);
+}
+
+/* Encabezado con título a la izquierda y enlace a la derecha */
+.encabezado {
+    display: flex;
+    /*sirve para repartir el espacio sobrante entre los elementos internos de forma horizontal*/
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.titulo-icono {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.titulo-icono i,
+.icono-morado {
+    color: var(--color-boton);
+}
+
+.ver-todos {
+    font-size: var(--fs-caption);
+    font-weight: var(--peso-semibold);
+    color: var(--color-boton);
+}
+
+.icono-blanco {
+    color: var(--color-blanco);
+}
+
+.estado,
+.en-linea {
+    color: var(--color-verde);
+}
+
+/*  FOROS  */
+.subtitulo {
+    margin-top: 6px;
+}
+
+.buscador {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 16px 0;
+    padding: 10px 14px;
+    border: 1px solid var(--color-trazo);
+    border-radius: 8px;
+    background-color: var(--color-banner);
+    color: var(--color-blanco);
+}
+
+.buscador input {
+    flex: 1;
+    /*  Elimina el recuadro gris u sombra, Elimina el anillo o resplandor de color*/
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--color-blanco);
+    font-family: var(--fuente);
+    font-size: var(--fs-body2);
+}
+
+.filtros {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.filtro {
+    padding: 6px 14px;
+    border-radius: 999px;
+    background-color: var(--color-trazo);
+    color: var(--color-texto);
+    font-size: var(--fs-caption);
+    font-weight: var(--peso-semibold);
+}
+
+.filtro.activo {
+    background-color: var(--color-boton);
+    color: var(--color-blanco);
+}
+
+.posts {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.post {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border: 1px solid var(--color-trazo);
+    border-radius: 8px;
+    background-color: var(--color-banner);
+}
+
+.post-icono {
+    font-size: 28px;
+    color: var(--color-blanco);
+}
+
+.post-texto {
+    flex: 1;
+}
+
+.post-comentar {
+    align-self: flex-end;
+    color: var(--color-blanco);
+}
+
+.nuevo-post {
+    width: 100%;
+    text-transform: none;
+}
+
+.mostrando {
+    margin-top: 16px;
+}
+
+/* GRUPOS */
+/* GRID: 2 tarjetas de grupo */
+.grupos-lista {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px;
+    border: 1px solid var(--color-trazo);
+    border-radius: 10px;
+    background-color: var(--color-banner);
+}
+
+.grupo-icono {
+    font-size: 24px;
+    color: var(--color-blanco);
+}
+
+.btn-unirse {
+    margin-top: 8px;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: var(--color-trazo);
+    color: var(--color-texto);
+    font-size: var(--fs-body2);
+    font-weight: var(--peso-semibold);
+}
+
+/*  EVENTOS */
+/* GRID: 2 eventos lado a lado */
+.eventos-lista {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.evento {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.evento img {
+    width: 110px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.evento-info {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-trazo);
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* GRID: contador con 3 casillas iguales */
+.contador {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.tiempo {
+    padding: 6px 0;
+    border-radius: 6px;
+    background-color: var(--color-trazo);
+}
+
+.tiempo .numero {
+    font-size: var(--fs-body);
+    font-weight: var(--peso-bold);
+    color: var(--color-blanco);
+}
+
+.evento .boton {
+    display: block;
+    width: 100%;
+    padding: 6px;
+    font-size: var(--fs-caption);
+}
+
+.evento .boton-borde {
+    border-color: var(--color-blanco);
+}
+
+/* AMIGOS Y COMENTARIOS */
+.amigos-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.amigo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px;
+    border: 1px solid var(--color-trazo);
+    border-radius: 8px;
+    background-color: var(--color-banner);
+}
+
+.amigo img,
+.comentario img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.amigo-info {
+    flex: 1;
+}
+
+.comentario {
+    margin-top: 12px;
+    padding: 10px;
+    border: 1px solid var(--color-trazo);
+    border-radius: 8px;
+    background-color: var(--color-banner);
+}
+
+.comentario-cabecera {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.comentario-pie {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.votos {
+    display: flex;
+    gap: 10px;
+    color: var(--color-blanco);
+}
